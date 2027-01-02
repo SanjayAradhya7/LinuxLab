@@ -1,0 +1,5 @@
+#	Find the second-highest number
+
+numbers=(12 45 8 99 23 67 34)
+
+
